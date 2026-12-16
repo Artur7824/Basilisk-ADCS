@@ -5,7 +5,7 @@ Este repositório contém o processo de desenvolvimento de uma simulação do si
 O projeto final simula a transição operacional da espaçonave em dois estágios principais de missão:
 1. **Estágio 1 — Detumbling:** Atuação via Magnetorquers (**Hyperion HT-MTQ200**) utilizando a lei de controle **B-dot**.
 2. **Estágio 2 — Apontamento grosso (Apontamento de corpo):** Atuação via 3x _Reaction Wheels_ (**Hyperion RW210**), com estimação de atitude via **_Unscented Kalman Filter_ (UKF)** integrando dados do  Giroscópio (**MPU-9250**) e _Star Tracker_ (**ST-200**).
-3. **Estágio 2 — Apontamento fino (Apontamento óptico):** Atuação simulada pelo pat_block, simulando um FSM A7M20.2-2000AL da Mirrorcle, controle PID e quad-sensor.
+3. **Estágio 3 — Apontamento fino (Apontamento óptico):** Atuação simulada pelo pat_block, simulando um FSM A7M20.2-2000AL da Mirrorcle, controle PID e quad-sensor.
 
 ---
 
